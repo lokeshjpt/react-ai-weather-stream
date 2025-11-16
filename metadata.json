@@ -1,0 +1,5 @@
+{
+  "name": "AI Weather Stream",
+  "description": "A web application that demonstrates a streamable weather report client, simulating a connection to a Spring AI MCP server. It uses the Gemini API to generate and stream weather data in real-time.",
+  "requestFramePermissions": []
+}
